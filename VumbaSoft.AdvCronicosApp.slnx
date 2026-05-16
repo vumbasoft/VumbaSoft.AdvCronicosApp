@@ -1,0 +1,24 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/VumbaSoft.AdvCronicosApp.Domain/VumbaSoft.AdvCronicosApp.Domain.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.Application/VumbaSoft.AdvCronicosApp.Application.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.EntityFrameworkCore/VumbaSoft.AdvCronicosApp.EntityFrameworkCore.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.Web/VumbaSoft.AdvCronicosApp.Web.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.Domain.Shared/VumbaSoft.AdvCronicosApp.Domain.Shared.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.Application.Contracts/VumbaSoft.AdvCronicosApp.Application.Contracts.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.HttpApi/VumbaSoft.AdvCronicosApp.HttpApi.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.HttpApi.Client/VumbaSoft.AdvCronicosApp.HttpApi.Client.csproj" />
+        <Project Path="src/VumbaSoft.AdvCronicosApp.DbMigrator/VumbaSoft.AdvCronicosApp.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/VumbaSoft.AdvCronicosApp.Application.Tests/VumbaSoft.AdvCronicosApp.Application.Tests.csproj" />
+        <Project Path="test/VumbaSoft.AdvCronicosApp.Web.Tests/VumbaSoft.AdvCronicosApp.Web.Tests.csproj" />
+        <Project Path="test/VumbaSoft.AdvCronicosApp.EntityFrameworkCore.Tests/VumbaSoft.AdvCronicosApp.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/VumbaSoft.AdvCronicosApp.TestBase/VumbaSoft.AdvCronicosApp.TestBase.csproj" />
+        <Project Path="test/VumbaSoft.AdvCronicosApp.Domain.Tests/VumbaSoft.AdvCronicosApp.Domain.Tests.csproj" />
+        <Project Path="test/VumbaSoft.AdvCronicosApp.HttpApi.Client.ConsoleTestApp/VumbaSoft.AdvCronicosApp.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>

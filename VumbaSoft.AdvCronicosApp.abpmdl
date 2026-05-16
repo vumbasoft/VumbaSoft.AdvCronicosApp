@@ -1,0 +1,113 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.3.0",
+      "isInstalled": true,
+      "creationTime": "05/16/2026 00:26:59 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "VumbaSoft.AdvCronicosApp.Application": {
+      "path": "src/VumbaSoft.AdvCronicosApp.Application/VumbaSoft.AdvCronicosApp.Application.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.Application.Tests": {
+      "path": "test/VumbaSoft.AdvCronicosApp.Application.Tests/VumbaSoft.AdvCronicosApp.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "VumbaSoft.AdvCronicosApp.Domain.Shared": {
+      "path": "src/VumbaSoft.AdvCronicosApp.Domain.Shared/VumbaSoft.AdvCronicosApp.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.Application.Contracts": {
+      "path": "src/VumbaSoft.AdvCronicosApp.Application.Contracts/VumbaSoft.AdvCronicosApp.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.HttpApi": {
+      "path": "src/VumbaSoft.AdvCronicosApp.HttpApi/VumbaSoft.AdvCronicosApp.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.HttpApi.Client": {
+      "path": "src/VumbaSoft.AdvCronicosApp.HttpApi.Client/VumbaSoft.AdvCronicosApp.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.Web": {
+      "path": "src/VumbaSoft.AdvCronicosApp.Web/VumbaSoft.AdvCronicosApp.Web.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.Web.Tests": {
+      "path": "test/VumbaSoft.AdvCronicosApp.Web.Tests/VumbaSoft.AdvCronicosApp.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "VumbaSoft.AdvCronicosApp.EntityFrameworkCore.Tests": {
+      "path": "test/VumbaSoft.AdvCronicosApp.EntityFrameworkCore.Tests/VumbaSoft.AdvCronicosApp.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "VumbaSoft.AdvCronicosApp.EntityFrameworkCore": {
+      "path": "src/VumbaSoft.AdvCronicosApp.EntityFrameworkCore/VumbaSoft.AdvCronicosApp.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.TestBase": {
+      "path": "test/VumbaSoft.AdvCronicosApp.TestBase/VumbaSoft.AdvCronicosApp.TestBase.abppkg",
+      "folder": "test"
+    },
+    "VumbaSoft.AdvCronicosApp.Domain.Tests": {
+      "path": "test/VumbaSoft.AdvCronicosApp.Domain.Tests/VumbaSoft.AdvCronicosApp.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "VumbaSoft.AdvCronicosApp.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/VumbaSoft.AdvCronicosApp.HttpApi.Client.ConsoleTestApp/VumbaSoft.AdvCronicosApp.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "VumbaSoft.AdvCronicosApp.DbMigrator": {
+      "path": "src/VumbaSoft.AdvCronicosApp.DbMigrator/VumbaSoft.AdvCronicosApp.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "VumbaSoft.AdvCronicosApp.Domain": {
+      "path": "src/VumbaSoft.AdvCronicosApp.Domain/VumbaSoft.AdvCronicosApp.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
